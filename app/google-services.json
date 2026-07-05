@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "354851863879",
+    "project_id": "student-attendance-manag-d2fdb",
+    "storage_bucket": "student-attendance-manag-d2fdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:354851863879:android:cb1be6021eda8db33fa062",
+        "android_client_info": {
+          "package_name": "com.example.attendace"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX7Eh8JGz3gOlOALgyow8yPj4ryA7lU5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
